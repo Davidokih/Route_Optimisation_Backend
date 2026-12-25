@@ -1,0 +1,10 @@
+export type { ChaosSettings, RouteSolverGateway, SolverAdminGateway, SolverRunRepository } from './application/ports';
+export { SolverTimeoutError } from './application/ports';
+export { ResilienceUseCases } from './application/resilience.use-cases';
+export { RollingHorizonController, type ControllerDeps } from './application/rolling-horizon-controller';
+export { CircuitBreaker, type CircuitSnapshot, type CircuitState } from './domain/circuit-breaker';
+export type { SolverRun } from './domain/solver-run';
+export { HttpRouteSolverGateway } from './infrastructure/http-route-solver.gateway';
+export { InProcessRouteSolver } from './infrastructure/in-process-route.solver';
+export { MongoSolverRunRepository } from './infrastructure/mongo-solver-run.repository';
+export { optimizationRoutes } from './presentation/optimization.routes';

@@ -1,0 +1,10 @@
+export { FleetBroadcaster } from './application/fleet-broadcaster';
+export { MutationQueue } from './application/mutation-queue';
+export type { CommitResult, FleetMutation, FleetSnapshot, FleetStateRepository } from './application/ports';
+export { isOpen, OPEN_STATUSES, type Order, type OrderCreator, type OrderStatus, parseStopId, type Priority, stopId, type StopType } from './domain/order';
+export type { RiderPosition, RiderState, RiderStatus, RiderView, RouteStop } from './domain/rider';
+export { activeRiders, finalizeRider, lockedStopOf, toRouteStop } from './domain/rider-route';
+export { isDelayed, remainingRouteS, routeDistanceM, withEtas } from './domain/route-metrics';
+export { RedisFleetStateRepository } from './infrastructure/redis-fleet-state.repository';
+export { fleetRoutes } from './presentation/fleet.routes';
+export { registerFleetSocket } from './presentation/fleet.socket';
